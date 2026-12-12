@@ -248,7 +248,7 @@ The contact form uses **EmailJS** for serverless email handling:
 1. Form fields: Name, Email, Message
 2. Client-side validation
 3. Success/error feedback
-4. Email sent to: bradmatera@gmail.com
+4. Contact form: https://bradleymatera.dev/contact/
 
 ---
 
@@ -267,7 +267,7 @@ The contact form uses **EmailJS** for serverless email handling:
 ## 📬 Contact
 
 **Bradley Matera**
-- 📧 Email: bradmatera@gmail.com
+- 📧 Contact: https://bradleymatera.dev/contact/
 - 💼 LinkedIn: [Brad Matera](https://www.linkedin.com/in/championingempatheticwebsolutionsthroughcode/)
 - 🐙 GitHub: [@BradleyMatera](https://github.com/BradleyMatera)
 - 🎥 YouTube: [@bradmatera](https://www.youtube.com/@bradmatera)

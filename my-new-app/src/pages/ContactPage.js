@@ -71,7 +71,7 @@ const ContactPage = () => {
           I’m open to opportunities, collaborations, or discussions about web development. Reach out below!
         </Typography>
         <Typography variant="body1" paragraph>
-          Email me directly at: <a href="mailto:bradmatera@gmail.com" style={{ color: '#64ffda', textDecoration: 'underline' }}>bradmatera@gmail.com</a>
+          Send a message: <a href="https://bradleymatera.dev/contact/" style={{ color: '#64ffda', textDecoration: 'underline' }}>https://bradleymatera.dev/contact/</a>
         </Typography>
         <Typography variant="body1" paragraph>
           Or use this form:

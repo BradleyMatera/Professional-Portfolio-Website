@@ -67,12 +67,12 @@ export default function Footer() {
               ))}
             </div>
             <p className="text-gray-300">
-              Email:{" "}
+              Contact:{" "}
               <Link
-                href="mailto:bradmatera@gmail.com"
+                href="https://bradleymatera.dev/contact/"
                 className="text-[#64ffda] hover:text-[#fb8b24] transition-colors"
               >
-                bradmatera@gmail.com
+                https://bradleymatera.dev/contact/
               </Link>
             </p>
           </div>

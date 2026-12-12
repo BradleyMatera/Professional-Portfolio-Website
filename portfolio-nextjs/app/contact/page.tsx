@@ -126,12 +126,12 @@ export default function ContactPage() {
             <Card className="bg-[#1c1c1c] border border-[#fb8b24]/20">
               <CardBody className="p-8">
                 <p className="text-gray-300 mb-4">
-                  Email me directly at:{" "}
+                  Send a message:{" "}
                   <Link
-                    href="mailto:bradmatera@gmail.com"
+                    href="https://bradleymatera.dev/contact/"
                     className="text-[#64ffda] hover:text-[#fb8b24] transition-colors font-medium"
                   >
-                    bradmatera@gmail.com
+                    https://bradleymatera.dev/contact/
                   </Link>
                 </p>
                 <p className="text-gray-400 mb-6">Or use this form:</p>

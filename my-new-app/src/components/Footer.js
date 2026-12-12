@@ -35,7 +35,7 @@ const Footer = () => (
             <FaCodepen />
           </IconWrapper>
         </SocialIcons>
-        <SectionText>Email: bradmatera@gmail.com</SectionText>
+        <SectionText>Contact: https://bradleymatera.dev/contact/</SectionText>
       </Section>
     </Content>
     <BottomBar>

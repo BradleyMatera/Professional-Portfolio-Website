@@ -92,7 +92,7 @@ Opens at [http://localhost:5000](http://localhost:5000).
 
 ## 📬 Contact
 For questions or collaboration:  
-- **Email**: bradmatera@gmail.com  
+- **Email**: https://bradleymatera.dev/contact/  
 - **GitHub**: [BradleyMatera](https://github.com/BradleyMatera)  
 - **LinkedIn**: [Brad Matera](https://www.linkedin.com/in/championingempatheticwebsolutionsthroughcode/)  
 
